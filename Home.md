@@ -16,3 +16,4 @@ JAVA3.0   is  divided into  25 modules  they  are
 
   [JAVA3.0.1 ,JAVA3.0.2  upto  JAVA3.0.25].
 
+it  is  othewise  known as  web7.0.
